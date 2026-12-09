@@ -1,3 +1,4 @@
+import calendar
 import json
 from collections import OrderedDict
 from datetime import date
@@ -37,19 +38,6 @@ def is_active(day):
 def compute_stats(days, total):
     has_counts = all(d["count"] is not None for d in days)
 
-    # Streak atual: o dia de hoje so quebra a sequencia depois que acaba, entao ignora hoje se for zero
-    end = len(days) - 1
-    if not is_active(days[end]):
-        end -= 1
-    cur_len, start = 0, end
-    while start >= 0 and is_active(days[start]):
-        cur_len += 1
-        start -= 1
-    current = {
-        "len": cur_len,
-        "range": f"{fmt_date(days[start + 1]['date'])} – {fmt_date(days[end]['date'])}" if cur_len else "no active streak",
-    }
-
     # Maior streak
     best_len, best_start, run, run_start = 0, 0, 0, 0
     for i, day in enumerate(days):
@@ -66,9 +54,18 @@ def compute_stats(days, total):
         "range": f"{fmt_date(days[best_start]['date'])} – {fmt_date(days[best_start + best_len - 1]['date'])}" if best_len else "—",
     }
 
+    # Mes atual (ate o ultimo dia dos dados) e mes passado (inteiro)
+    last = date.fromisoformat(days[-1]["date"])
+    prev_year, prev_month = (last.year - 1, 12) if last.month == 1 else (last.year, last.month - 1)
+    cur_key = f"{last.year:04d}-{last.month:02d}"
+    prev_key = f"{prev_year:04d}-{prev_month:02d}"
+    prev_last_day = calendar.monthrange(prev_year, prev_month)[1]
+    cur_name, prev_name = MONTHS[last.month - 1], MONTHS[prev_month - 1]
+
     active_days = sum(1 for d in days if is_active(d))
     stats = {
-        "current": current,
+        "this_month_range": f"{cur_name} 1 – {cur_name} {last.day}",
+        "last_month_range": f"{prev_name} 1 – {prev_name} {prev_last_day}",
         "longest": longest,
         "active_days": active_days,
         "n_days": len(days),
@@ -84,6 +81,8 @@ def compute_stats(days, total):
             months[key] = months.get(key, 0) + d["count"]
         stats.update({
             "total": total,
+            "this_month": months.get(cur_key, 0),
+            "last_month": months.get(prev_key, 0),
             "best_count": best_day["count"],
             "best_date": fmt_date(best_day["date"]),
             "avg": total / active_days if active_days else 0,
@@ -111,9 +110,9 @@ def build_svg(stats):
 
     pct = round(100 * stats["active_days"] / stats["n_days"])
     tiles = [
-        tile(12, 30, 0, "current streak", stats["current"]["len"], plural(stats["current"]["len"]), stats["current"]["range"], accent=True),
+        tile(12, 30, 0, "this month", num("this_month"), "", stats["this_month_range"], accent=True),
         tile(207, 30, 1, "longest streak", stats["longest"]["len"], plural(stats["longest"]["len"]), stats["longest"]["range"]),
-        tile(12, 98, 2, "contributions", num("total"), "", "in the last year"),
+        tile(12, 98, 2, "last month", num("last_month"), "", stats["last_month_range"]),
         tile(207, 98, 3, "active days", stats["active_days"], f'/ {stats["n_days"]}', f"{pct}% of the year"),
         tile(12, 166, 4, "best day", num("best_count"), "", stats["best_date"] if has_counts else "—"),
         tile(207, 166, 5, "avg / active day", num("avg", lambda v: f"{v:.1f}"), "", "contributions"),

@@ -32,9 +32,9 @@
   <text class="title" x="200" y="17" text-anchor="middle">leonardolyrio@github: ~ $ ./stats.sh</text>
   <g class="tile" style="animation-delay: 0.00s">
     <rect class="panel" x="12" y="30" width="181" height="62" rx="6" />
-    <text class="label" x="22" y="46">$ current streak</text>
-    <text class="value accent" x="22" y="71">3<tspan class="unit" dx="5">days</tspan></text>
-    <text class="sub" x="22" y="86">Dec 7 – Dec 9</text>
+    <text class="label" x="22" y="46">$ this month</text>
+    <text class="value accent" x="22" y="71">30</text>
+    <text class="sub" x="22" y="86">Dec 1 – Dec 9</text>
   </g>
   <g class="tile" style="animation-delay: 0.12s">
     <rect class="panel" x="207" y="30" width="181" height="62" rx="6" />
@@ -44,9 +44,9 @@
   </g>
   <g class="tile" style="animation-delay: 0.24s">
     <rect class="panel" x="12" y="98" width="181" height="62" rx="6" />
-    <text class="label" x="22" y="114">$ contributions</text>
-    <text class="value" x="22" y="139">244</text>
-    <text class="sub" x="22" y="154">in the last year</text>
+    <text class="label" x="22" y="114">$ last month</text>
+    <text class="value" x="22" y="139">33</text>
+    <text class="sub" x="22" y="154">Nov 1 – Nov 30</text>
   </g>
   <g class="tile" style="animation-delay: 0.36s">
     <rect class="panel" x="207" y="98" width="181" height="62" rx="6" />

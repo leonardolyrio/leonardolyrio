@@ -10,7 +10,7 @@
 
 <h3><code>leonardolyrio@github ~ $ whoami</code></h3>
 <img alt="ASCII art animation" src="./ascii-portrait.gif" width="339" height="339" />
-<img alt="GitHub streak and contribution stats, refreshed daily" src="./stats.svg" width="377" />
+<img alt="GitHub contribution stats, refreshed daily" src="./stats.svg" width="377" />
 
 <br><br>
 
