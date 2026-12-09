@@ -9,11 +9,7 @@
 <br><br>
 
 <h3><code>leonardolyrio@github ~ $ whoami</code></h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img alt="ASCII Art Portrait" src="dark_mode.svg" width="370" />
-</picture>
+<img alt="ASCII art animation" src="./ascii-portrait.gif" width="339" height="339" />
 <img alt="GitHub streak and contribution stats, refreshed daily" src="./stats.svg" width="377" />
 
 <br><br>
