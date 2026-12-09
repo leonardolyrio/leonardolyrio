@@ -16,7 +16,9 @@
 
 <h3><code>leonardolyrio@github ~ $ ./links.sh</code></h3>
 
-**Frontend Developer · HTML · CSS · JavaScript · React · Tailwind**
+**Full Stack Developer in training · HTML · CSS · JavaScript · React · Tailwind**  
+currently learning: async JavaScript · React hooks · Node.js · Linux  
+focused on UI details and animations
 
 [GitHub](https://github.com/leonardolyrio) · [LinkedIn](https://linkedin.com/in/leonardolyrio) · [Email](mailto:leonardolyrio.contato@gmail.com) · [Discord](https://discord.com/users/741416255486951478)
 
