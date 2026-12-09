@@ -33,7 +33,7 @@
   <g class="tile" style="animation-delay: 0.00s">
     <rect class="panel" x="12" y="30" width="181" height="62" rx="6" />
     <text class="label" x="22" y="46">$ this month</text>
-    <text class="value accent" x="22" y="71">30</text>
+    <text class="value accent" x="22" y="71">38</text>
     <text class="sub" x="22" y="86">Dec 1 – Dec 9</text>
   </g>
   <g class="tile" style="animation-delay: 0.12s">
@@ -63,7 +63,7 @@
   <g class="tile" style="animation-delay: 0.60s">
     <rect class="panel" x="207" y="166" width="181" height="62" rx="6" />
     <text class="label" x="217" y="182">$ avg / active day</text>
-    <text class="value" x="217" y="207">3.9</text>
+    <text class="value" x="217" y="207">4.0</text>
     <text class="sub" x="217" y="222">contributions</text>
   </g>
   <g class="tile" style="animation-delay: 0.72s">
@@ -95,6 +95,6 @@
   <text class="month" x="309.5" y="346" text-anchor="middle">O</text>
   <rect class="bar" x="328.4" y="311" width="17" height="23" rx="2" style="animation-delay: 1.45s" />
   <text class="month" x="336.9" y="346" text-anchor="middle">N</text>
-  <rect class="bar" x="355.8" y="313" width="17" height="21" rx="2" style="animation-delay: 1.50s" />
+  <rect class="bar" x="355.8" y="308" width="17" height="26" rx="2" style="animation-delay: 1.50s" />
   <text class="month" x="364.3" y="346" text-anchor="middle">D</text>
 </svg>
