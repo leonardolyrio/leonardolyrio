@@ -156,10 +156,6 @@ def build_svg(stats):
     .bar {{ fill: #2da44e; }}
     .bar.hi {{ fill: #1a7f37; }}
     .peak {{ font: 700 9px {SANS}; fill: #1f2328; }}
-    .tile {{ opacity: 0; animation: fadeIn 0.6s ease-out forwards; }}
-    @keyframes fadeIn {{ from {{ opacity: 0; transform: translateY(6px); }} to {{ opacity: 1; transform: translateY(0); }} }}
-    .bar {{ transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: grow 0.8s ease-out forwards; }}
-    @keyframes grow {{ to {{ transform: scaleY(1); }} }}
     @media (prefers-color-scheme: dark) {{
       .frame {{ fill: #0d1117; stroke: #30363d; }}
       .panel {{ fill: #161b22; stroke: #30363d; }}

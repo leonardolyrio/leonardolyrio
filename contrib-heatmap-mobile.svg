@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 153" width="432" height="153">
   <style>
     .box { rx: 2; ry: 2; transform-box: fill-box; transform-origin: center; opacity: 0; animation: pop 0.6s ease-out both; }
-    .box.on { animation: pop 0.6s ease-out both, flash 0.75s ease-out both; }
+    .box.on { animation: pop-on 0.6s ease-out both; }
     @keyframes pop { 0% { opacity: 0; transform: scale(0.2); } 60% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
-    @keyframes flash { 0%, 45% { fill: #b4ffaa; } }
+    @keyframes pop-on { 0% { opacity: 0; transform: scale(0.2); fill: #b4ffaa; } 45% { fill: #b4ffaa; } 60% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: scale(1); } }
     @media (prefers-reduced-motion: reduce) { .box { opacity: 1 !important; animation: none !important; } }
     .lbl { font: 10px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #57606a; }
     .cap { font: 700 11px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
