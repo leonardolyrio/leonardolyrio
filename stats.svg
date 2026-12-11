@@ -30,7 +30,7 @@
     <rect class="panel" x="12" y="30" width="181" height="62" rx="6" />
     <text class="label" x="22" y="46">$ this month</text>
     <text class="value accent" x="22" y="71">61</text>
-    <text class="sub" x="22" y="86">Dec 1 – Dec 10</text>
+    <text class="sub" x="22" y="86">Dec 1 – Dec 11</text>
   </g>
   <g class="tile" style="animation-delay: 0.12s">
     <rect class="panel" x="207" y="30" width="181" height="62" rx="6" />
@@ -47,7 +47,7 @@
   <g class="tile" style="animation-delay: 0.36s">
     <rect class="panel" x="207" y="98" width="181" height="62" rx="6" />
     <text class="label" x="217" y="114">$ active days</text>
-    <text class="value" x="217" y="139">64<tspan class="unit" dx="5">/ 369</tspan></text>
+    <text class="value" x="217" y="139">64<tspan class="unit" dx="5">/ 370</tspan></text>
     <text class="sub" x="217" y="154">17% of the year</text>
   </g>
   <g class="tile" style="animation-delay: 0.48s">
